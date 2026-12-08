@@ -7,6 +7,27 @@
 
     <!-- ✅ SEOタグ：jekyll-seo-tagによる自動生成 -->
     {% seo %}
+    {% if page.slug == 'home' %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "@id": {{ '/' | absolute_url | append: '#paz' | jsonify }},
+      "name": "Counseling Space paz",
+      "alternateName": "カウンセリングスペースpaz",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "email": "info@counselingspacepaz.com",
+      "address": {
+        "@type": "PostalAddress",
+        "postalCode": "410-0801",
+        "addressRegion": "静岡県",
+        "addressLocality": "沼津市",
+        "streetAddress": "大手町4-3-28 リバーサイド大手町502",
+        "addressCountry": "JP"
+      }
+    }
+    </script>
+    {% endif %}
 
     <!-- 🌐 robots制御: production 以外で noindex を適用 -->
     {% if jekyll.environment != 'production' %}
