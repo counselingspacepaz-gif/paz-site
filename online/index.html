@@ -1,0 +1,242 @@
+---
+layout: default
+title: オンラインカウンセリングのご案内｜女性のトラウマ・愛着の相談
+description: 女性のトラウマ・愛着、幼少期の親子関係、発達特性、子育て・子どもの発達に関する保護者のご相談を、臨床心理士・公認心理師がオンラインでお受けしています。料金・ご利用の流れ・利用規約をご案内します。
+permalink: /online/
+hero_image: /images/sections/online-hero.jpg
+slug: online
+---
+
+{% comment %}
+  オンライン専用ページ（2026-12-29 運営会議指示書・最終指示書に基づく実装案）
+  - 本番公開は、Forms・Bookings・paz OSとの整合確認と運営会議の最終承認後
+  - 予約ボタンは既存のMicrosoft Bookingsへ直接リンクし、booking_clickを計測する
+    （/booking/ の microsoft-bookings-link と同じイベント名。page_pathで区別）
+  - 規約・プライバシーポリシーPDFは contents/ 配下に配置する想定
+    （既存の terms-of-service-inperson.pdf / privacy-policy-paz.pdf と同じ置き場）
+{% endcomment %}
+
+<section class="hero section section--hero" data-page-slug="{{ page.slug }}">
+  <div class="hero__bg" style="background-image: url('{{ page.hero_image | relative_url }}');"></div>
+  <div class="hero__content inner">
+    <h1 class="hero__title">オンラインカウンセリングのご案内</h1>
+    <p class="hero__subtitle">
+      <span class="hero__line-break">女性のトラウマ・愛着の相談を、</span>
+      <span class="hero__line-break">落ち着ける場所から</span>
+    </p>
+    <p class="hero__text">臨床心理士・公認心理師による心理支援です。遠方にお住まいの方や、通うことが難しい方にもご相談いただけます。</p>
+    <a href="https://outlook.office.com/book/paz1@counselingspacepaz.com/"
+       class="btn btn--cta js-booking-click"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="オンラインカウンセリングの予約画面を開く（別画面）">
+      オンラインで予約する
+    </a>
+  </div>
+</section>
+
+<style>
+  /* オンライン専用ページ用（既存CSSの .inner / .btn / .pricing-grid 等を流用し、
+     本文セクションの読み幅だけを補う。booking/counselorページのページ内style方式に合わせる） */
+  .online-page .online-section { padding: 4rem 0; }
+  .online-page .online-section--alt { background: var(--color-bg-light); }
+  .online-page .online-text { max-width: 800px; margin: 0 auto; line-height: 1.9; }
+  .online-page .online-text h2 { margin-bottom: 1.5rem; }
+  .online-page .online-text p { margin-bottom: 1.2rem; }
+  .online-page .online-text ul,
+  .online-page .online-text ol { margin: 0 0 1.2rem 1.4rem; }
+  .online-page .online-text li { margin-bottom: 0.6rem; }
+  .online-page .online-cta { text-align: center; padding: 4rem 0; }
+  .online-page .online-cta p { margin-bottom: 1.5rem; line-height: 1.9; }
+  @media (max-width: 767px) {
+    .online-page .online-section { padding: 3rem 0; }
+    .online-page .online-cta { padding: 3rem 0; }
+  }
+</style>
+
+<div class="online-page">
+
+  <section class="online-section">
+    <div class="inner">
+      <div class="online-text">
+        <p>Counseling Space pazは、静岡県沼津市にある女性と子どものためのカウンセリングスペースです。オンラインカウンセリングでは、遠方にお住まいの方や、通うことが難しい方にも、ご自宅など落ち着ける場所からご相談いただけます。</p>
+        <p>主なご相談は、トラウマや愛着の問題、幼少期の親子関係にまつわる生きづらさ、発達特性のある女性の悩み、子育てや子どもの発達に関する保護者のご相談です。</p>
+        <p>pazでは、現在の症状や困りごとだけでなく、これまでの生活や人との関係、その方が置かれている環境なども大切にしながら、一人ひとりに合った心理支援を考えていきます。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="online-section online-section--alt">
+    <div class="inner">
+      <div class="online-text">
+        <h2>こんなご相談に対応しています</h2>
+        <ul>
+          <li>過去のつらい経験が、今の生活や人間関係に影響している</li>
+          <li>親との関係や、幼少期の家庭環境のことを整理したい</li>
+          <li>安心できる関係が築きにくい、人との距離感で疲れてしまう</li>
+          <li>発達特性があり、職場や家庭で生きづらさを感じている</li>
+          <li>子育てや子どもの発達について、保護者として相談したい</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="online-section">
+    <div class="inner">
+      <div class="online-text">
+        <h2>オンラインで受けられるカウンセリング</h2>
+        <p>オンラインの対象は、初回カウンセリング・通常カウンセリング・トラウマカウンセリングです。親子カウンセリングとカップルカウンセリングは対面のみとなります。</p>
+        <p>pazの対象は、年齢を問わず女性の方と、15歳以下のお子さまです。子ども本人のオンライン相談については、内容や状況により個別に判断します。18歳未満の方がご利用になる場合は、保護者の同意が必要です。まずはメールまたはLINEでご相談ください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="online-section online-section--alt">
+    <div class="inner">
+      <div class="online-text">
+        <h2>カウンセラーの専門性・経験</h2>
+        <p>臨床心理士・公認心理師として、心理の仕事に25年以上従事しています。トラウマケア（EMDRを含む）、発達特性・発達障害、愛着、ソーシャルスキルトレーニング（SST）を専門とし、女性と子どもの相談を中心に行ってきました。</p>
+        <p>村瀬嘉代子先生のグループ・スーパービジョンを長年受け、共著『村瀬嘉代子のスーパービジョン』（金剛出版）の執筆にも参加しています。詳しくは<a href="{{ '/counselor/' | relative_url }}">カウンセラー紹介ページ</a>をご覧ください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="online-section">
+    <div class="inner">
+      <div class="online-text">
+        <h2>トラウマカウンセリングとEMDRについて</h2>
+        <p>pazでは、過去のつらい経験や幼少期の親子関係などが、現在の生活や人間関係に影響している方への心理支援を行っています。</p>
+        <p>トラウマに関するご相談は、オンラインでもお受けしています。EMDRについてもオンラインでの実施経験がありますが、ご相談の内容や心身の状態、面接環境などを踏まえ、実施の可否や方法を個別に検討しています。</p>
+        <p>初回カウンセリングでは、これまでの経緯や現在の困りごとをうかがいながら、どのような支援が適切かを一緒に考えていきます。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--pricing inner">
+    <h2 class="section__title">料金</h2>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <h3>初回カウンセリング（80分）</h3>
+        <p class="price">10,000円<span>（税込）</span></p>
+        <p class="card-note">※初めての方はこちらをお選びください</p>
+      </div>
+      <div class="pricing-card">
+        <h3>通常カウンセリング（50分）</h3>
+        <p class="price">8,000円<span>（税込）</span></p>
+      </div>
+      <div class="pricing-card">
+        <h3>トラウマカウンセリング<br>（EMDR含む）（80分）</h3>
+        <p class="price">13,000円<span>（税込）</span></p>
+      </div>
+    </div>
+    <div class="section-note">
+      <p>※オンライン・対面とも同一料金です。お支払いは銀行振込でお願いしています。</p>
+      <p>※親子・カップルカウンセリングを含む料金の全体は、<a href="{{ '/booking/' | relative_url }}">料金・ご予約ページ</a>をご確認ください。</p>
+    </div>
+  </section>
+
+  <section class="online-section online-section--alt">
+    <div class="inner">
+      <div class="online-text">
+        <h2>ご利用の流れ</h2>
+        <ol>
+          <li>Web予約から、初回カウンセリングの日時をお選びください。新規のご予約は、面接日の3日前まで受け付けています。空き状況は予約画面でご確認いただけます。</li>
+          <li>事前にMicrosoft Formsで、利用規約への同意と必要事項の入力をお願いします。緊急連絡先のご登録もお願いしています（家族に限らず、友人・医療機関・相談支援事業所など、安全確保や支援に協力できる方・機関で構いません。個人の方を登録する場合は、事前にその方の了承を得てください）。</li>
+          <li>精神科・心療内科等に通院中の方は、事前に主治医の許可をお願いしています。オンラインの場合は口頭での許可でも構いません。Formsで通院先・主治医名・服薬状況・許可の有無を確認し、必要に応じて承諾書の提出をお願いする場合があります。</li>
+          <li>18歳未満の方がご利用になる場合は、保護者の同意が必要です。</li>
+          <li>料金は銀行振込で、面接日の3日前までの入金をお願いしています。</li>
+          <li>面接はMicrosoft Teamsで行います。面接用のURLは事前にご案内します。当日は、安定した通信環境で、第三者に会話を聞かれる心配のない場所からご参加ください。</li>
+        </ol>
+        <p>主治医の許可が得られていない場合や、心身の状態などからオンラインでの心理支援が適切ではないと判断した場合には、ご利用をお断りすることがあります。開始後も、健康状態・安全性・生活状況・面接環境などに応じて、中断・休止・終了とする場合や、対面への切り替え、医療機関・その他の専門機関の利用をご提案する場合があります。</p>
+        <p>緊急連絡先は、救急医療の代替ではありません。緊急時には、医療機関や救急への連絡を優先してください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--terms" aria-labelledby="online-terms-title">
+    <div class="inner">
+      <div class="terms-card">
+        <h2 id="online-terms-title">利用規約・プライバシーポリシー</h2>
+        <p>オンラインカウンセリングのご利用前に、利用規約とプライバシーポリシーをご確認ください。</p>
+        <div class="terms-actions">
+          <a href="{{ '/contents/terms-of-service-online.pdf' | relative_url }}"
+             class="btn btn--secondary"
+             target="_blank"
+             rel="noopener noreferrer">
+            オンライン利用規約（PDF）
+          </a>
+          <a href="{{ '/contents/privacy-policy-online.pdf' | relative_url }}"
+             class="btn btn--secondary"
+             target="_blank"
+             rel="noopener noreferrer">
+            オンライン専用プライバシーポリシー（PDF）
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="online-section">
+    <div class="inner">
+      <div class="online-text">
+        <h2>よくあるご質問</h2>
+        <div class="faq-accordion">
+          <details>
+            <summary>オンラインと対面で料金は異なりますか？</summary>
+            <div class="faq-answer"><p>同一料金です。</p></div>
+          </details>
+          <details>
+            <summary>支払い方法を教えてください。</summary>
+            <div class="faq-answer"><p>オンラインの場合は銀行振込でお願いしています。面接日の3日前までの入金をお願いしています。</p></div>
+          </details>
+          <details>
+            <summary>精神科・心療内科に通院中でも受けられますか？</summary>
+            <div class="faq-answer"><p>主治医の許可があればお受けできます。オンラインの場合は口頭での許可でも構いません。Formsで通院先・主治医名・服薬状況・許可の有無を確認し、必要に応じて承諾書の提出をお願いする場合があります。</p></div>
+          </details>
+          <details>
+            <summary>子ども本人のオンライン相談はできますか？</summary>
+            <div class="faq-answer"><p>内容や状況により個別に判断します。まずはメールまたはLINEでご相談ください。親子カウンセリングは対面のみです。</p></div>
+          </details>
+          <details>
+            <summary>予約変更・キャンセルはどうなりますか？</summary>
+            <div class="faq-answer"><p>面接日の2日前までの変更・キャンセルは無料です。前日のキャンセルは面接料金の50％、当日の変更・キャンセルと無断キャンセルは100％です。前日の予約変更には、無料になる条件があります。お支払い済みの料金を返金する場合、利用者都合によるキャンセルの返金時の振込手数料は利用者負担となります。paz都合によるキャンセルは全額返金します。詳細は<a href="{{ '/booking/' | relative_url }}#policy-title">料金・ご予約ページのキャンセルポリシー</a>をご確認ください。</p></div>
+          </details>
+          <details>
+            <summary>連絡方法を教えてください。</summary>
+            <div class="faq-answer"><p>メールまたはLINEでお願いしています。予約変更・キャンセル、当日のご連絡もメールまたはLINEでお知らせください。</p></div>
+          </details>
+        </div>
+        <p style="margin-top: 2rem;">pazの考え方や臨床の視点は、<a href="{{ '/blog/' | relative_url }}">読みもの</a>でもご紹介しています。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="online-cta">
+    <div class="inner">
+      <p>カウンセリングでは、うまく話そうとしなくて大丈夫です。<br>今の困りごとや、これまでの経緯を一緒に整理しながら、進め方を考えていきます。</p>
+      <a href="https://outlook.office.com/book/paz1@counselingspacepaz.com/"
+         class="btn btn--cta js-booking-click"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="オンラインカウンセリングの予約画面を開く（別画面）">
+        オンラインで予約する
+      </a>
+    </div>
+  </section>
+
+</div>
+
+{% if site.google_analytics and jekyll.environment == 'production' %}
+<script>
+    document.querySelectorAll('.js-booking-click').forEach(function (link) {
+        link.addEventListener('click', function () {
+            if (typeof window.gtag === 'function') {
+                window.gtag('event', 'booking_click', {
+                    page_path: '/online/',
+                    link_url: link.href
+                });
+            }
+        });
+    });
+</script>
+{% endif %}

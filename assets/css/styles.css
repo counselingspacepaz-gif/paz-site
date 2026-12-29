@@ -114,6 +114,10 @@ h1, h2, h3, h4 { font-weight: 700; color: var(--color-secondary); line-height: 1
         min-width: 0;
         text-align: center;
     }
+    /* ナビ7項目（オンライン追加）: 最後の1項目を2列分に広げて中央に置く */
+    .site-nav li:last-child {
+        grid-column: 1 / -1;
+    }
     .site-nav a {
         padding: 0.55rem 0.2rem;
         font-size: 0.88rem;
